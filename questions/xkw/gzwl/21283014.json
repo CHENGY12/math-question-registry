@@ -14,13 +14,23 @@
       "operation_id": "88f94ba84d6f4f11be0b32f1f2c0d0cc",
       "owner": "yqchen",
       "to": "reserved"
+    },
+    {
+      "action": "transition",
+      "at": "2026-11-29T04:09:52+00:00",
+      "batch_id": "wuli-20261114-yqchen-c254",
+      "claim_token": "5e2f5707728d46f590727f8cfae966c3",
+      "from": "reserved",
+      "operation_id": "77621e6ff9d3489392374dc280cefc49",
+      "owner": "yqchen",
+      "to": "downloading"
     }
   ],
   "key": "xkw/gzwl/21283014",
   "owner": "yqchen",
   "platform": "xkw",
   "question_id": "21283014",
-  "state": "reserved",
+  "state": "downloading",
   "subject": "gzwl",
-  "updated_at": "2026-11-28T18:01:11+00:00"
+  "updated_at": "2026-11-29T04:09:52+00:00"
 }
