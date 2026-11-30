@@ -14,13 +14,23 @@
       "operation_id": "ce7554008dc14315ac766141b4a7c3ce",
       "owner": "huan",
       "to": "reserved"
+    },
+    {
+      "action": "transition",
+      "at": "2026-11-30T13:58:52+00:00",
+      "batch_id": "yuwen-20261130-hua-c09",
+      "claim_token": "1ab0a3599a5949d3b649ec5848ac9be3",
+      "from": "reserved",
+      "operation_id": "24d900664204436592758fe4ed10eb26",
+      "owner": "huan",
+      "to": "downloading"
     }
   ],
   "key": "xkw/gzyw/25275248",
   "owner": "huan",
   "platform": "xkw",
   "question_id": "25275248",
-  "state": "reserved",
+  "state": "downloading",
   "subject": "gzyw",
-  "updated_at": "2026-11-30T13:57:47+00:00"
+  "updated_at": "2026-11-30T13:58:52+00:00"
 }
