@@ -14,13 +14,23 @@
       "operation_id": "78e8e00ab4354b92a2b79dba99d2a55d",
       "owner": "teacher_user",
       "to": "reserved"
+    },
+    {
+      "action": "transition",
+      "at": "2026-12-01T02:31:24+00:00",
+      "batch_id": "shengwu-20261118-teacher_user-sw4-c50",
+      "claim_token": "7b1b3cc72a2449debc4dd4f2a3d9331b",
+      "from": "reserved",
+      "operation_id": "ece96ae5fd25473f93039e55c4e10832",
+      "owner": "teacher_user",
+      "to": "downloading"
     }
   ],
   "key": "xkw/gzsw/25385811",
   "owner": "teacher_user",
   "platform": "xkw",
   "question_id": "25385811",
-  "state": "reserved",
+  "state": "downloading",
   "subject": "gzsw",
-  "updated_at": "2026-12-01T02:28:29+00:00"
+  "updated_at": "2026-12-01T02:31:24+00:00"
 }
