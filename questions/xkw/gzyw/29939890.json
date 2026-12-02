@@ -1,0 +1,26 @@
+{
+  "account_id": "xkw090245056",
+  "batch_id": "yuwen-20261130-hua-c27",
+  "claim_token": "83ffb2e6a0754f1fa0bb5f348e349c8d",
+  "claimed_at": "2026-12-02T12:57:00+00:00",
+  "format": "math-question-team-registry/1",
+  "history": [
+    {
+      "action": "claim",
+      "at": "2026-12-02T12:57:00+00:00",
+      "batch_id": "yuwen-20261130-hua-c27",
+      "claim_token": "83ffb2e6a0754f1fa0bb5f348e349c8d",
+      "from": null,
+      "operation_id": "8d2c7925d347447fb43372db603293dc",
+      "owner": "huan",
+      "to": "reserved"
+    }
+  ],
+  "key": "xkw/gzyw/29939890",
+  "owner": "huan",
+  "platform": "xkw",
+  "question_id": "29939890",
+  "state": "reserved",
+  "subject": "gzyw",
+  "updated_at": "2026-12-02T12:57:00+00:00"
+}
