@@ -1,0 +1,26 @@
+{
+  "account_id": "account_teacher_user_2",
+  "batch_id": "dili-20261203-teacher_Admin-hx1-c92",
+  "claim_token": "90be575a6e8748ae88e726da0ef788eb",
+  "claimed_at": "2026-12-03T05:39:37+00:00",
+  "format": "math-question-team-registry/1",
+  "history": [
+    {
+      "action": "claim",
+      "at": "2026-12-03T05:39:37+00:00",
+      "batch_id": "dili-20261203-teacher_Admin-hx1-c92",
+      "claim_token": "90be575a6e8748ae88e726da0ef788eb",
+      "from": null,
+      "operation_id": "759d2151b02c4a9684fc75b7b4ef72e9",
+      "owner": "teacher_Admin",
+      "to": "reserved"
+    }
+  ],
+  "key": "xkw/gzdl/27654793",
+  "owner": "teacher_Admin",
+  "platform": "xkw",
+  "question_id": "27654793",
+  "state": "reserved",
+  "subject": "gzdl",
+  "updated_at": "2026-12-03T05:39:37+00:00"
+}
