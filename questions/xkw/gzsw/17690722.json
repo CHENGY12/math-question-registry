@@ -1,0 +1,26 @@
+{
+  "account_id": "account_teacher_user_7",
+  "batch_id": "shengwu-20261117-teacher_user-sw3-c134",
+  "claim_token": "9e55e91044cf4791b9761c97ca584244",
+  "claimed_at": "2026-12-11T03:46:46+00:00",
+  "format": "math-question-team-registry/1",
+  "history": [
+    {
+      "action": "claim",
+      "at": "2026-12-11T03:46:46+00:00",
+      "batch_id": "shengwu-20261117-teacher_user-sw3-c134",
+      "claim_token": "9e55e91044cf4791b9761c97ca584244",
+      "from": null,
+      "operation_id": "7ddf7ad6852a483fa8962cc250478713",
+      "owner": "teacher_user",
+      "to": "reserved"
+    }
+  ],
+  "key": "xkw/gzsw/17690722",
+  "owner": "teacher_user",
+  "platform": "xkw",
+  "question_id": "17690722",
+  "state": "reserved",
+  "subject": "gzsw",
+  "updated_at": "2026-12-11T03:46:46+00:00"
+}
