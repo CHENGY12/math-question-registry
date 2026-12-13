@@ -24,13 +24,25 @@
       "operation_id": "b243d7f5be5a451b8428665b162480e5",
       "owner": "teacher_Admin",
       "to": "downloading"
+    },
+    {
+      "action": "transition",
+      "at": "2026-12-13T03:13:51+00:00",
+      "batch_id": "dili-20261213-teacher_Admin-hx5-c215",
+      "claim_token": "fdeba48da3e64d96a89e5a70d1b8071b",
+      "from": "downloading",
+      "operation_id": "c36949a74cb446e2ba8f5637ec122fc8",
+      "owner": "teacher_Admin",
+      "to": "captured"
     }
   ],
   "key": "xkw/gzdl/32374502",
+  "local_status": "source_received",
   "owner": "teacher_Admin",
   "platform": "xkw",
   "question_id": "32374502",
-  "state": "downloading",
+  "source_sha256": "5b7886dd32cc18519d2d2afb3a3f7cd18cbc447c12ba40c34013f5fa91555b6e",
+  "state": "captured",
   "subject": "gzdl",
-  "updated_at": "2026-12-13T03:12:24+00:00"
+  "updated_at": "2026-12-13T03:13:51+00:00"
 }
