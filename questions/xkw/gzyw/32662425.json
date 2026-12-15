@@ -24,13 +24,25 @@
       "operation_id": "5e26866787f44acd93ae9a246899d037",
       "owner": "huan",
       "to": "downloading"
+    },
+    {
+      "action": "transition",
+      "at": "2026-12-15T14:00:34+00:00",
+      "batch_id": "yuwen-20261130-guangyi-c38",
+      "claim_token": "cec82874cc924a6cb69e08ee1551183e",
+      "from": "downloading",
+      "operation_id": "d503be3ebe40485aa78dcb1c600f9bab",
+      "owner": "huan",
+      "to": "captured"
     }
   ],
   "key": "xkw/gzyw/32662425",
+  "local_status": "source_received",
   "owner": "huan",
   "platform": "xkw",
   "question_id": "32662425",
-  "state": "downloading",
+  "source_sha256": "64491aec9c8f0e0eea77121cf2f8019284bb13785b373e5dc62bb1a8b9215373",
+  "state": "captured",
   "subject": "gzyw",
-  "updated_at": "2026-12-15T13:58:58+00:00"
+  "updated_at": "2026-12-15T14:00:34+00:00"
 }
