@@ -24,13 +24,25 @@
       "operation_id": "bc79582d372c455c94dcbad20ee61ac8",
       "owner": "teacher_user",
       "to": "downloading"
+    },
+    {
+      "action": "transition",
+      "at": "2026-12-23T02:39:51+00:00",
+      "batch_id": "yingyu-20261222-teacher_user-sw5-c01",
+      "claim_token": "5df64b4a6ac94da6a45b4a5a3ce74b90",
+      "from": "downloading",
+      "operation_id": "c41265c5804e4fa59297e29011d4928f",
+      "owner": "teacher_user",
+      "to": "captured"
     }
   ],
   "key": "xkw/gzyy/30600436",
+  "local_status": "source_received",
   "owner": "teacher_user",
   "platform": "xkw",
   "question_id": "30600436",
-  "state": "downloading",
+  "source_sha256": "7c65f20366b08187f7f82f74d2dc4561ab0365e4a0caaeb7cd9c9a95d3af0364",
+  "state": "captured",
   "subject": "gzyy",
-  "updated_at": "2026-12-23T02:21:52+00:00"
+  "updated_at": "2026-12-23T02:39:51+00:00"
 }
